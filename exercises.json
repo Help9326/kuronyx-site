@@ -1,0 +1,3872 @@
+[
+ {
+  "id": "wall-pushup",
+  "name": "شنا دیواری",
+  "en": "Wall Push-up",
+  "level": 1
+ },
+ {
+  "id": "incline-pushup",
+  "name": "شنا شیب مثبت",
+  "en": "Incline Push-up",
+  "level": 1
+ },
+ {
+  "id": "knee-pushup",
+  "name": "شنا روی زانو",
+  "en": "Knee Push-up",
+  "level": 1
+ },
+ {
+  "id": "standard-pushup",
+  "name": "شنا استاندارد",
+  "en": "Standard Push-up",
+  "level": 2
+ },
+ {
+  "id": "wide-pushup",
+  "name": "شنا دست باز",
+  "en": "Wide Push-up",
+  "level": 2
+ },
+ {
+  "id": "close-grip-pushup",
+  "name": "شنا دست جمع",
+  "en": "Close-grip Push-up",
+  "level": 2
+ },
+ {
+  "id": "diamond-pushup",
+  "name": "شنا الماسی",
+  "en": "Diamond Push-up",
+  "level": 3
+ },
+ {
+  "id": "staggered-pushup",
+  "name": "شنا دست نامتقارن",
+  "en": "Staggered Push-up",
+  "level": 3
+ },
+ {
+  "id": "decline-pushup",
+  "name": "شنا شیب منفی",
+  "en": "Decline Push-up",
+  "level": 3
+ },
+ {
+  "id": "archer-pushup",
+  "name": "شنا آرچر",
+  "en": "Archer Push-up",
+  "level": 4
+ },
+ {
+  "id": "assisted-one-arm-pushup",
+  "name": "شنا تک‌دست کمکی",
+  "en": "Assisted One-arm Push-up",
+  "level": 4
+ },
+ {
+  "id": "one-arm-pushup",
+  "name": "شنا تک‌دست",
+  "en": "One-arm Push-up",
+  "level": 5
+ },
+ {
+  "id": "pseudo-planche-pushup",
+  "name": "شنا شبه پلانچ",
+  "en": "Pseudo Planche Push-up",
+  "level": 4
+ },
+ {
+  "id": "sphinx-pushup",
+  "name": "شنا اسفینکس",
+  "en": "Sphinx Push-up",
+  "level": 3
+ },
+ {
+  "id": "scapular-pushup",
+  "name": "شنا کتف",
+  "en": "Scapular Push-up",
+  "level": 1
+ },
+ {
+  "id": "hindu-pushup",
+  "name": "شنا هندی",
+  "en": "Hindu Push-up",
+  "level": 3
+ },
+ {
+  "id": "dive-bomber-pushup",
+  "name": "شنا دایو بامبر",
+  "en": "Dive Bomber Push-up",
+  "level": 4
+ },
+ {
+  "id": "clapping-pushup",
+  "name": "شنا پرشی با دست زدن",
+  "en": "Clapping Push-up",
+  "level": 5
+ },
+ {
+  "id": "pike-hold",
+  "name": "پایک ثابت",
+  "en": "Pike Hold",
+  "level": 2
+ },
+ {
+  "id": "pike-push-up",
+  "name": "شنا پایک",
+  "en": "Pike Push-up",
+  "level": 3
+ },
+ {
+  "id": "elevated-pike-push-up",
+  "name": "شنا پایک پا بلند",
+  "en": "Elevated Pike Push-up",
+  "level": 3
+ },
+ {
+  "id": "wall-handstand-hold",
+  "name": "بالانس کنار دیوار",
+  "en": "Wall Handstand Hold",
+  "level": 3
+ },
+ {
+  "id": "wall-handstand-push-up",
+  "name": "شنا بالانس دیواری",
+  "en": "Wall Handstand Push-up",
+  "level": 5
+ },
+ {
+  "id": "negative-handstand-push-up",
+  "name": "بالانس منفی",
+  "en": "Negative Handstand Push-up",
+  "level": 4
+ },
+ {
+  "id": "freestanding-handstand-push-up",
+  "name": "شنا بالانس آزاد",
+  "en": "Freestanding Handstand Push-up",
+  "level": 5
+ },
+ {
+  "id": "deficit-handstand-push-up",
+  "name": "شنا بالانس عمیق",
+  "en": "Deficit Handstand Push-up",
+  "level": 5
+ },
+ {
+  "id": "handstand-kick-up",
+  "name": "ورود ضربه‌ای به بالانس",
+  "en": "Handstand Kick-up",
+  "level": 5
+ },
+ {
+  "id": "wall-walk",
+  "name": "راه رفتن روی دیوار",
+  "en": "Wall Walk",
+  "level": 4
+ },
+ {
+  "id": "support-hold",
+  "name": "نگه‌داری روی پارالل",
+  "en": "Support Hold",
+  "level": 2
+ },
+ {
+  "id": "assisted-dip",
+  "name": "دیپ کمکی",
+  "en": "Assisted Dip",
+  "level": 2
+ },
+ {
+  "id": "negative-dip",
+  "name": "دیپ منفی",
+  "en": "Negative Dip",
+  "level": 3
+ },
+ {
+  "id": "parallel-bar-dip",
+  "name": "دیپ پارالل",
+  "en": "Parallel Bar Dip",
+  "level": 3
+ },
+ {
+  "id": "chest-dip",
+  "name": "دیپ سینه",
+  "en": "Chest Dip",
+  "level": 3
+ },
+ {
+  "id": "triceps-dip",
+  "name": "دیپ پشت بازو",
+  "en": "Triceps Dip",
+  "level": 3
+ },
+ {
+  "id": "straight-bar-dip",
+  "name": "دیپ تک‌میله",
+  "en": "Straight Bar Dip",
+  "level": 4
+ },
+ {
+  "id": "korean-dip",
+  "name": "دیپ کره‌ای",
+  "en": "Korean Dip",
+  "level": 5
+ },
+ {
+  "id": "archer-dip",
+  "name": "دیپ آرچر",
+  "en": "Archer Dip",
+  "level": 5
+ },
+ {
+  "id": "impossible-dip",
+  "name": "دیپ ایمپاسیبل",
+  "en": "Impossible Dip",
+  "level": 5
+ },
+ {
+  "id": "dead-hang",
+  "name": "آویزان آزاد",
+  "en": "Dead Hang",
+  "level": 1
+ },
+ {
+  "id": "active-hang",
+  "name": "آویزان فعال",
+  "en": "Active Hang",
+  "level": 2
+ },
+ {
+  "id": "scapular-pull-up",
+  "name": "بارفیکس کتف",
+  "en": "Scapular Pull-up",
+  "level": 2
+ },
+ {
+  "id": "assisted-pull-up",
+  "name": "بارفیکس کمکی",
+  "en": "Assisted Pull-up",
+  "level": 2
+ },
+ {
+  "id": "negative-pull-up",
+  "name": "بارفیکس منفی",
+  "en": "Negative Pull-up",
+  "level": 3
+ },
+ {
+  "id": "standard-pull-up",
+  "name": "بارفیکس معمولی",
+  "en": "Standard Pull-up",
+  "level": 2
+ },
+ {
+  "id": "chin-up",
+  "name": "بارفیکس دست برعکس",
+  "en": "Chin-up",
+  "level": 2
+ },
+ {
+  "id": "neutral-grip-pull-up",
+  "name": "بارفیکس موازی",
+  "en": "Neutral Grip Pull-up",
+  "level": 2
+ },
+ {
+  "id": "wide-grip-pull-up",
+  "name": "بارفیکس دست باز",
+  "en": "Wide Grip Pull-up",
+  "level": 3
+ },
+ {
+  "id": "close-grip-pull-up",
+  "name": "بارفیکس دست جمع",
+  "en": "Close Grip Pull-up",
+  "level": 3
+ },
+ {
+  "id": "commando-pull-up",
+  "name": "بارفیکس کماندویی",
+  "en": "Commando Pull-up",
+  "level": 3
+ },
+ {
+  "id": "archer-pull-up",
+  "name": "بارفیکس آرچر",
+  "en": "Archer Pull-up",
+  "level": 4
+ },
+ {
+  "id": "typewriter-pull-up",
+  "name": "بارفیکس ماشین‌تحریری",
+  "en": "Typewriter Pull-up",
+  "level": 5
+ },
+ {
+  "id": "l-sit-pull-up",
+  "name": "بارفیکس ال‌سیت",
+  "en": "L-sit Pull-up",
+  "level": 4
+ },
+ {
+  "id": "assisted-one-arm-pull-up",
+  "name": "بارفیکس تک‌دست کمکی",
+  "en": "Assisted One-arm Pull-up",
+  "level": 4
+ },
+ {
+  "id": "one-arm-pull-up",
+  "name": "بارفیکس تک‌دست",
+  "en": "One-arm Pull-up",
+  "level": 5
+ },
+ {
+  "id": "bent-knee-inverted-row",
+  "name": "پارویی معکوس زانوخم",
+  "en": "Bent-knee Inverted Row",
+  "level": 1
+ },
+ {
+  "id": "inverted-row",
+  "name": "پارویی معکوس",
+  "en": "Inverted Row",
+  "level": 2
+ },
+ {
+  "id": "feet-elevated-row",
+  "name": "پارویی پا بلند",
+  "en": "Feet-elevated Row",
+  "level": 2
+ },
+ {
+  "id": "wide-grip-row",
+  "name": "پارویی دست باز",
+  "en": "Wide Grip Row",
+  "level": 3
+ },
+ {
+  "id": "close-grip-row",
+  "name": "پارویی دست جمع",
+  "en": "Close Grip Row",
+  "level": 3
+ },
+ {
+  "id": "supinated-row",
+  "name": "پارویی دست برعکس",
+  "en": "Supinated Row",
+  "level": 3
+ },
+ {
+  "id": "archer-row",
+  "name": "پارویی آرچر",
+  "en": "Archer Row",
+  "level": 4
+ },
+ {
+  "id": "one-arm-row",
+  "name": "پارویی تک‌دست",
+  "en": "One-arm Row",
+  "level": 4
+ },
+ {
+  "id": "tuck-front-lever-row",
+  "name": "پارویی فرانت لور جمع",
+  "en": "Tuck Front Lever Row",
+  "level": 5
+ },
+ {
+  "id": "front-lever-row",
+  "name": "پارویی فرانت لور",
+  "en": "Front Lever Row",
+  "level": 5
+ },
+ {
+  "id": "prone-lat-pulldown",
+  "name": "لت خوابیده روی شکم",
+  "en": "Prone Lat Pulldown",
+  "level": 1
+ },
+ {
+  "id": "reverse-snow-angel",
+  "name": "فرشتهٔ برفی معکوس",
+  "en": "Reverse Snow Angel",
+  "level": 2
+ },
+ {
+  "id": "prone-y-raise",
+  "name": "نشر دمر Y",
+  "en": "Prone Y Raise",
+  "level": 2
+ },
+ {
+  "id": "prone-t-raise",
+  "name": "نشر دمر T",
+  "en": "Prone T Raise",
+  "level": 2
+ },
+ {
+  "id": "prone-w-raise",
+  "name": "نشر دمر W",
+  "en": "Prone W Raise",
+  "level": 2
+ },
+ {
+  "id": "prone-swimmer",
+  "name": "شناگر دمر",
+  "en": "Prone Swimmer",
+  "level": 2
+ },
+ {
+  "id": "superman",
+  "name": "سوپرمن",
+  "en": "Superman",
+  "level": 2
+ },
+ {
+  "id": "reverse-plank",
+  "name": "پلانک معکوس",
+  "en": "Reverse Plank",
+  "level": 2
+ },
+ {
+  "id": "self-resisted-row",
+  "name": "پارویی با مقاومت خودی",
+  "en": "Self-resisted Row",
+  "level": 1
+ },
+ {
+  "id": "self-resisted-biceps-curl",
+  "name": "جلو بازو با مقاومت خودی",
+  "en": "Self-resisted Biceps Curl",
+  "level": 1
+ },
+ {
+  "id": "assisted-squat",
+  "name": "اسکوات کمکی",
+  "en": "Assisted Squat",
+  "level": 1
+ },
+ {
+  "id": "bodyweight-squat",
+  "name": "اسکوات وزن بدن",
+  "en": "Bodyweight Squat",
+  "level": 1
+ },
+ {
+  "id": "sumo-squat",
+  "name": "اسکوات سومو",
+  "en": "Sumo Squat",
+  "level": 2
+ },
+ {
+  "id": "narrow-stance-squat",
+  "name": "اسکوات پا جمع",
+  "en": "Narrow Stance Squat",
+  "level": 2
+ },
+ {
+  "id": "deep-squat",
+  "name": "اسکوات عمیق",
+  "en": "Deep Squat",
+  "level": 2
+ },
+ {
+  "id": "wall-sit",
+  "name": "نشستن کنار دیوار",
+  "en": "Wall Sit",
+  "level": 1
+ },
+ {
+  "id": "cossack-squat",
+  "name": "اسکوات قزاقی",
+  "en": "Cossack Squat",
+  "level": 2
+ },
+ {
+  "id": "skater-squat",
+  "name": "اسکوات اسکیت‌باز",
+  "en": "Skater Squat",
+  "level": 3
+ },
+ {
+  "id": "assisted-pistol-squat",
+  "name": "پیستول کمکی",
+  "en": "Assisted Pistol Squat",
+  "level": 3
+ },
+ {
+  "id": "pistol-squat",
+  "name": "پیستول اسکوات",
+  "en": "Pistol Squat",
+  "level": 5
+ },
+ {
+  "id": "shrimp-squat",
+  "name": "اسکوات میگویی",
+  "en": "Shrimp Squat",
+  "level": 4
+ },
+ {
+  "id": "sissy-squat",
+  "name": "سیسی اسکوات",
+  "en": "Sissy Squat",
+  "level": 4
+ },
+ {
+  "id": "forward-lunge",
+  "name": "لانج جلو",
+  "en": "Forward Lunge",
+  "level": 2
+ },
+ {
+  "id": "reverse-lunge",
+  "name": "لانج عقب",
+  "en": "Reverse Lunge",
+  "level": 2
+ },
+ {
+  "id": "walking-lunge",
+  "name": "لانج راه‌رفتنی",
+  "en": "Walking Lunge",
+  "level": 2
+ },
+ {
+  "id": "side-lunge",
+  "name": "لانج جانبی",
+  "en": "Side Lunge",
+  "level": 2
+ },
+ {
+  "id": "curtsy-lunge",
+  "name": "لانج ضربدری",
+  "en": "Curtsy Lunge",
+  "level": 2
+ },
+ {
+  "id": "split-squat",
+  "name": "اسکوات گام باز",
+  "en": "Split Squat",
+  "level": 2
+ },
+ {
+  "id": "bulgarian-split-squat",
+  "name": "اسکوات بلغاری",
+  "en": "Bulgarian Split Squat",
+  "level": 3
+ },
+ {
+  "id": "atg-split-squat",
+  "name": "اسپلیت اسکوات عمیق",
+  "en": "ATG Split Squat",
+  "level": 3
+ },
+ {
+  "id": "lunge-knee-drive",
+  "name": "لانج با بالا آوردن زانو",
+  "en": "Lunge Knee Drive",
+  "level": 3
+ },
+ {
+  "id": "step-up",
+  "name": "صعود روی سکو",
+  "en": "Step-up",
+  "level": 2
+ },
+ {
+  "id": "glute-bridge",
+  "name": "پل باسن",
+  "en": "Glute Bridge",
+  "level": 1
+ },
+ {
+  "id": "single-leg-glute-bridge",
+  "name": "پل باسن تک‌پا",
+  "en": "Single-leg Glute Bridge",
+  "level": 2
+ },
+ {
+  "id": "hip-thrust",
+  "name": "هیپ تراست",
+  "en": "Hip Thrust",
+  "level": 2
+ },
+ {
+  "id": "single-leg-hip-thrust",
+  "name": "هیپ تراست تک‌پا",
+  "en": "Single-leg Hip Thrust",
+  "level": 2
+ },
+ {
+  "id": "frog-pump",
+  "name": "پمپ قورباغه‌ای",
+  "en": "Frog Pump",
+  "level": 2
+ },
+ {
+  "id": "hamstring-walkout",
+  "name": "قدم پاشنه در پل",
+  "en": "Hamstring Walkout",
+  "level": 2
+ },
+ {
+  "id": "sliding-leg-curl",
+  "name": "پشت پا لغزشی",
+  "en": "Sliding Leg Curl",
+  "level": 3
+ },
+ {
+  "id": "nordic-hamstring-curl",
+  "name": "پشت پا نوردیک",
+  "en": "Nordic Hamstring Curl",
+  "level": 4
+ },
+ {
+  "id": "reverse-nordic-curl",
+  "name": "نوردیک معکوس",
+  "en": "Reverse Nordic Curl",
+  "level": 3
+ },
+ {
+  "id": "single-leg-deadlift",
+  "name": "ددلیفت تک‌پا",
+  "en": "Single-leg Deadlift",
+  "level": 2
+ },
+ {
+  "id": "standing-calf-raise",
+  "name": "ساق ایستاده",
+  "en": "Standing Calf Raise",
+  "level": 1
+ },
+ {
+  "id": "single-leg-calf-raise",
+  "name": "ساق تک‌پا",
+  "en": "Single-leg Calf Raise",
+  "level": 2
+ },
+ {
+  "id": "crunch",
+  "name": "کرانچ",
+  "en": "Crunch",
+  "level": 1
+ },
+ {
+  "id": "reverse-crunch",
+  "name": "کرانچ معکوس",
+  "en": "Reverse Crunch",
+  "level": 1
+ },
+ {
+  "id": "sit-up",
+  "name": "دراز و نشست",
+  "en": "Sit-up",
+  "level": 1
+ },
+ {
+  "id": "bicycle-crunch",
+  "name": "کرانچ دوچرخه",
+  "en": "Bicycle Crunch",
+  "level": 2
+ },
+ {
+  "id": "dead-bug",
+  "name": "ددباگ",
+  "en": "Dead Bug",
+  "level": 1
+ },
+ {
+  "id": "bird-dog",
+  "name": "برد داگ",
+  "en": "Bird Dog",
+  "level": 1
+ },
+ {
+  "id": "forearm-plank",
+  "name": "پلانک ساعد",
+  "en": "Forearm Plank",
+  "level": 1
+ },
+ {
+  "id": "high-plank",
+  "name": "پلانک دست صاف",
+  "en": "High Plank",
+  "level": 1
+ },
+ {
+  "id": "side-plank",
+  "name": "پلانک پهلو",
+  "en": "Side Plank",
+  "level": 2
+ },
+ {
+  "id": "side-plank-leg-raise",
+  "name": "پلانک پهلو با بالا بردن پا",
+  "en": "Side Plank Leg Raise",
+  "level": 3
+ },
+ {
+  "id": "plank-shoulder-tap",
+  "name": "لمس شانه در پلانک",
+  "en": "Plank Shoulder Tap",
+  "level": 2
+ },
+ {
+  "id": "hollow-body-hold",
+  "name": "هالو بادی ثابت",
+  "en": "Hollow Body Hold",
+  "level": 2
+ },
+ {
+  "id": "hollow-rock",
+  "name": "تاب هالو",
+  "en": "Hollow Rock",
+  "level": 2
+ },
+ {
+  "id": "arch-hold",
+  "name": "قوس دمر ثابت",
+  "en": "Arch Hold",
+  "level": 2
+ },
+ {
+  "id": "lying-leg-raise",
+  "name": "بالا بردن پا خوابیده",
+  "en": "Lying Leg Raise",
+  "level": 2
+ },
+ {
+  "id": "flutter-kick",
+  "name": "ضربهٔ پا تناوبی",
+  "en": "Flutter Kick",
+  "level": 1
+ },
+ {
+  "id": "scissor-kick",
+  "name": "قیچی پا",
+  "en": "Scissor Kick",
+  "level": 2
+ },
+ {
+  "id": "v-up",
+  "name": "دراز و نشست V",
+  "en": "V-up",
+  "level": 3
+ },
+ {
+  "id": "seated-pike-leg-lift",
+  "name": "بالا بردن پا در پایک نشسته",
+  "en": "Seated Pike Leg Lift",
+  "level": 3
+ },
+ {
+  "id": "dragon-flag",
+  "name": "دراگون فلگ",
+  "en": "Dragon Flag",
+  "level": 5
+ },
+ {
+  "id": "frog-stand",
+  "name": "تعادل قورباغه",
+  "en": "Frog Stand",
+  "level": 2
+ },
+ {
+  "id": "elbow-lever",
+  "name": "تعادل روی آرنج",
+  "en": "Elbow Lever",
+  "level": 4
+ },
+ {
+  "id": "tuck-l-sit",
+  "name": "ال‌سیت جمع",
+  "en": "Tuck L-sit",
+  "level": 3
+ },
+ {
+  "id": "l-sit",
+  "name": "ال‌سیت",
+  "en": "L-sit",
+  "level": 4
+ },
+ {
+  "id": "v-sit",
+  "name": "وی‌سیت",
+  "en": "V-sit",
+  "level": 5
+ },
+ {
+  "id": "manna",
+  "name": "مانا",
+  "en": "Manna",
+  "level": 5
+ },
+ {
+  "id": "freestanding-handstand",
+  "name": "بالانس آزاد",
+  "en": "Freestanding Handstand",
+  "level": 4
+ },
+ {
+  "id": "planche-lean",
+  "name": "انتقال وزن پلانچ",
+  "en": "Planche Lean",
+  "level": 3
+ },
+ {
+  "id": "tuck-planche",
+  "name": "پلانچ جمع",
+  "en": "Tuck Planche",
+  "level": 4
+ },
+ {
+  "id": "advanced-tuck-planche",
+  "name": "پلانچ جمع پیشرفته",
+  "en": "Advanced Tuck Planche",
+  "level": 5
+ },
+ {
+  "id": "straddle-planche",
+  "name": "پلانچ پا باز",
+  "en": "Straddle Planche",
+  "level": 5
+ },
+ {
+  "id": "full-planche",
+  "name": "پلانچ کامل",
+  "en": "Full Planche",
+  "level": 5
+ },
+ {
+  "id": "planche-push-up",
+  "name": "شنا پلانچ",
+  "en": "Planche Push-up",
+  "level": 5
+ },
+ {
+  "id": "tuck-front-lever",
+  "name": "فرانت لور جمع",
+  "en": "Tuck Front Lever",
+  "level": 4
+ },
+ {
+  "id": "straddle-front-lever",
+  "name": "فرانت لور پا باز",
+  "en": "Straddle Front Lever",
+  "level": 5
+ },
+ {
+  "id": "full-front-lever",
+  "name": "فرانت لور کامل",
+  "en": "Full Front Lever",
+  "level": 5
+ },
+ {
+  "id": "hanging-knee-raise",
+  "name": "بالا آوردن زانو آویزان",
+  "en": "Hanging Knee Raise",
+  "level": 2
+ },
+ {
+  "id": "hanging-leg-raise",
+  "name": "بالا آوردن پا آویزان",
+  "en": "Hanging Leg Raise",
+  "level": 3
+ },
+ {
+  "id": "toes-to-bar",
+  "name": "پنجه تا میله",
+  "en": "Toes to Bar",
+  "level": 4
+ },
+ {
+  "id": "hanging-windshield-wiper",
+  "name": "برف‌پاک‌کن آویزان",
+  "en": "Hanging Windshield Wiper",
+  "level": 4
+ },
+ {
+  "id": "hanging-l-sit",
+  "name": "ال‌سیت آویزان",
+  "en": "Hanging L-sit",
+  "level": 3
+ },
+ {
+  "id": "tuck-back-lever",
+  "name": "بک لور جمع",
+  "en": "Tuck Back Lever",
+  "level": 4
+ },
+ {
+  "id": "straddle-back-lever",
+  "name": "بک لور پا باز",
+  "en": "Straddle Back Lever",
+  "level": 5
+ },
+ {
+  "id": "full-back-lever",
+  "name": "بک لور کامل",
+  "en": "Full Back Lever",
+  "level": 5
+ },
+ {
+  "id": "skin-the-cat",
+  "name": "عبور پاها از میان دست‌ها",
+  "en": "Skin the Cat",
+  "level": 4
+ },
+ {
+  "id": "german-hang",
+  "name": "آویز آلمانی",
+  "en": "German Hang",
+  "level": 4
+ },
+ {
+  "id": "muscle-up",
+  "name": "ماسل‌آپ",
+  "en": "Muscle-up",
+  "level": 5
+ },
+ {
+  "id": "human-flag",
+  "name": "پرچم انسانی",
+  "en": "Human Flag",
+  "level": 5
+ },
+ {
+  "id": "ring-support-hold",
+  "name": "تکیهٔ ثابت روی حلقه",
+  "en": "Ring Support Hold",
+  "level": 2
+ },
+ {
+  "id": "ring-push-up",
+  "name": "شنا روی حلقه",
+  "en": "Ring Push-up",
+  "level": 2
+ },
+ {
+  "id": "ring-row",
+  "name": "پارویی حلقه",
+  "en": "Ring Row",
+  "level": 3
+ },
+ {
+  "id": "ring-pull-up",
+  "name": "بارفیکس حلقه",
+  "en": "Ring Pull-up",
+  "level": 3
+ },
+ {
+  "id": "ring-dip",
+  "name": "دیپ حلقه",
+  "en": "Ring Dip",
+  "level": 3
+ },
+ {
+  "id": "ring-fly",
+  "name": "فلای حلقه",
+  "en": "Ring Fly",
+  "level": 4
+ },
+ {
+  "id": "ring-biceps-curl",
+  "name": "جلو بازو حلقه",
+  "en": "Ring Biceps Curl",
+  "level": 3
+ },
+ {
+  "id": "ring-triceps-extension",
+  "name": "پشت بازو حلقه",
+  "en": "Ring Triceps Extension",
+  "level": 4
+ },
+ {
+  "id": "ring-muscle-up",
+  "name": "ماسل‌آپ حلقه",
+  "en": "Ring Muscle-up",
+  "level": 5
+ },
+ {
+  "id": "ring-rollout",
+  "name": "رول‌اوت حلقه",
+  "en": "Ring Rollout",
+  "level": 3
+ },
+ {
+  "id": "jumping-jack",
+  "name": "پروانه",
+  "en": "Jumping Jack",
+  "level": 1
+ },
+ {
+  "id": "high-knees",
+  "name": "دویدن زانوبلند",
+  "en": "High Knees",
+  "level": 2
+ },
+ {
+  "id": "mountain-climber",
+  "name": "کوهنورد",
+  "en": "Mountain Climber",
+  "level": 1
+ },
+ {
+  "id": "burpee",
+  "name": "برپی",
+  "en": "Burpee",
+  "level": 3
+ },
+ {
+  "id": "squat-jump",
+  "name": "اسکوات پرشی",
+  "en": "Squat Jump",
+  "level": 2
+ },
+ {
+  "id": "tuck-jump",
+  "name": "پرش زانو جمع",
+  "en": "Tuck Jump",
+  "level": 3
+ },
+ {
+  "id": "box-jump",
+  "name": "پرش روی جعبه",
+  "en": "Box Jump",
+  "level": 3
+ },
+ {
+  "id": "jumping-lunge",
+  "name": "لانج پرشی",
+  "en": "Jumping Lunge",
+  "level": 2
+ },
+ {
+  "id": "broad-jump",
+  "name": "پرش طول درجا",
+  "en": "Broad Jump",
+  "level": 2
+ },
+ {
+  "id": "bear-crawl",
+  "name": "راه رفتن خرسی",
+  "en": "Bear Crawl",
+  "level": 2
+ },
+ {
+  "id": "crab-walk",
+  "name": "راه رفتن خرچنگی",
+  "en": "Crab Walk",
+  "level": 2
+ },
+ {
+  "id": "jump-rope",
+  "name": "طناب زدن",
+  "en": "Jump Rope",
+  "level": 2
+ },
+ {
+  "id": "wrist-mobility",
+  "name": "تحرک مچ دست",
+  "en": "Wrist Mobility",
+  "level": 1
+ },
+ {
+  "id": "shoulder-circles",
+  "name": "چرخش شانه",
+  "en": "Shoulder Circles",
+  "level": 1
+ },
+ {
+  "id": "cat-cow",
+  "name": "گربه و گاو",
+  "en": "Cat-Cow",
+  "level": 1
+ },
+ {
+  "id": "thoracic-rotation",
+  "name": "چرخش ستون پشتی",
+  "en": "Thoracic Rotation",
+  "level": 1
+ },
+ {
+  "id": "90-90-hip-switch",
+  "name": "تعویض لگن ۹۰/۹۰",
+  "en": "90/90 Hip Switch",
+  "level": 1
+ },
+ {
+  "id": "hip-flexor-stretch",
+  "name": "کشش خم‌کنندهٔ ران",
+  "en": "Hip Flexor Stretch",
+  "level": 1
+ },
+ {
+  "id": "hamstring-stretch",
+  "name": "کشش پشت ران",
+  "en": "Hamstring Stretch",
+  "level": 1
+ },
+ {
+  "id": "calf-stretch",
+  "name": "کشش ساق",
+  "en": "Calf Stretch",
+  "level": 1
+ },
+ {
+  "id": "ankle-mobility",
+  "name": "تحرک مچ پا",
+  "en": "Ankle Mobility",
+  "level": 1
+ },
+ {
+  "id": "pancake-stretch",
+  "name": "کشش پنکیک",
+  "en": "Pancake Stretch",
+  "level": 2
+ },
+ {
+  "id": "single-leg-balance",
+  "name": "تعادل تک‌پا",
+  "en": "Single-leg Balance",
+  "level": 1
+ },
+ {
+  "id": "airplane-balance",
+  "name": "تعادل هواپیما",
+  "en": "Airplane Balance",
+  "level": 1
+ },
+ {
+  "id": "gym-0025",
+  "name": "پرس سینه هالتر",
+  "en": "barbell bench press",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0027",
+  "name": "زیربغل خم هالتر",
+  "en": "barbell bent over row",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0030",
+  "name": "پرس سینه دست جمع هالتر",
+  "en": "barbell close-grip bench press",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0031",
+  "name": "جلو بازو هالتر",
+  "en": "barbell curl",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0032",
+  "name": "ددلیفت هالتر",
+  "en": "barbell deadlift",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0033",
+  "name": "پرس زیرسینه هالتر",
+  "en": "barbell decline bench press",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0038",
+  "name": "جلو بازو درگ هالتر",
+  "en": "barbell drag curl",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0041",
+  "name": "نشر جلو هالتر",
+  "en": "barbell front raise",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0042",
+  "name": "اسکوات از جلو هالتر",
+  "en": "barbell front squat",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0043",
+  "name": "اسکوات کامل هالتر",
+  "en": "barbell full squat",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-1409",
+  "name": "پل باسن هالتر",
+  "en": "barbell glute bridge",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0044",
+  "name": "گود مورنینگ هالتر",
+  "en": "barbell good morning",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0046",
+  "name": "هاک اسکوات از پشت هالتر",
+  "en": "barbell hack squat",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-1436",
+  "name": "اسکوات های‌بار هالتر",
+  "en": "barbell high bar squat",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0047",
+  "name": "پرس بالاسینه هالتر",
+  "en": "barbell incline bench press",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-1719",
+  "name": "پرس بالاسینه دست جمع هالتر",
+  "en": "barbell incline close grip bench press",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0048",
+  "name": "پرس بالاسینه دست برعکس هالتر",
+  "en": "barbell incline reverse-grip press",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0051",
+  "name": "اسکوات جفرسون هالتر",
+  "en": "barbell jefferson squat",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-1410",
+  "name": "لانج جانبی هالتر",
+  "en": "barbell lateral lunge",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-1435",
+  "name": "اسکوات لو‌بار هالتر",
+  "en": "barbell low bar squat",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0054",
+  "name": "لانج رو به جلو هالتر",
+  "en": "barbell lunge",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0060",
+  "name": "پشت بازو خوابیده اسکال کراشر هالتر",
+  "en": "barbell lying triceps extension skull crusher",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0063",
+  "name": "اسکوات پا جمع هالتر",
+  "en": "barbell narrow stance squat",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0064",
+  "name": "زیربغل خم تک‌دست هالتر",
+  "en": "barbell one arm bent over row",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0069",
+  "name": "اسکوات بالای سر هالتر",
+  "en": "barbell overhead squat",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-1411",
+  "name": "مچ معکوس روی نیمکت هالتر",
+  "en": "barbell palms down wrist curl over a bench",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-1412",
+  "name": "مچ کف بالا روی نیمکت هالتر",
+  "en": "barbell palms up wrist curl over a bench",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-3017",
+  "name": "زیربغل پندلی هالتر",
+  "en": "barbell pendlay row",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-1751",
+  "name": "پرس سینه از روی پین هالتر",
+  "en": "barbell pin presses",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0070",
+  "name": "جلو بازو لاری هالتر",
+  "en": "barbell preacher curl",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0072",
+  "name": "جلو بازو عنکبوتی هالتر",
+  "en": "barbell prone incline curl",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0073",
+  "name": "پول‌اور هالتر",
+  "en": "barbell pullover",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0074",
+  "name": "رک پول هالتر",
+  "en": "barbell rack pull",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0076",
+  "name": "پارویی پشت شانه هالتر",
+  "en": "barbell rear delt row",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0078",
+  "name": "لانج معکوس هالتر",
+  "en": "barbell rear lunge",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0080",
+  "name": "جلو بازو دست برعکس هالتر",
+  "en": "barbell reverse curl",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0118",
+  "name": "زیربغل خم دست برعکس هالتر",
+  "en": "barbell reverse grip bent over row",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0081",
+  "name": "جلو بازو لاری دست برعکس هالتر",
+  "en": "barbell reverse preacher curl",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0084",
+  "name": "رول‌اوت شکم هالتر",
+  "en": "barbell rollout",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0085",
+  "name": "ددلیفت رومانیایی هالتر",
+  "en": "barbell romanian deadlift",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0088",
+  "name": "ساق نشسته هالتر",
+  "en": "barbell seated calf raise",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0090",
+  "name": "گود مورنینگ نشسته هالتر",
+  "en": "barbell seated good morning",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0091",
+  "name": "پرس سرشانه نشسته هالتر",
+  "en": "barbell seated overhead press",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0092",
+  "name": "پشت بازو بالای سر نشسته هالتر",
+  "en": "barbell seated overhead triceps extension",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0095",
+  "name": "شراگ هالتر",
+  "en": "barbell shrug",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-1756",
+  "name": "ددلیفت تک‌پا هالتر",
+  "en": "barbell single leg deadlift",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0099",
+  "name": "اسپلیت اسکوات بلغاری هالتر",
+  "en": "barbell single leg split squat",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0102",
+  "name": "اسکوات زانو‌زده هالتر",
+  "en": "barbell squat (on knees)",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-1372",
+  "name": "ساق ایستاده هالتر",
+  "en": "barbell standing calf raise",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0106",
+  "name": "جلو بازو دست جمع هالتر",
+  "en": "barbell standing close grip curl",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0109",
+  "name": "پشت بازو بالای سر ایستاده هالتر",
+  "en": "barbell standing overhead triceps extension",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0113",
+  "name": "جلو بازو دست باز هالتر",
+  "en": "barbell standing wide-grip curl",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0114",
+  "name": "استپ‌آپ هالتر",
+  "en": "barbell step-up",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0116",
+  "name": "ددلیفت پا صاف هالتر",
+  "en": "barbell straight leg deadlift",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0117",
+  "name": "ددلیفت سومو هالتر",
+  "en": "barbell sumo deadlift",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-3305",
+  "name": "تراستر هالتر",
+  "en": "barbell thruster",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0120",
+  "name": "کول هالتر",
+  "en": "barbell upright row",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0122",
+  "name": "پرس سینه دست باز هالتر",
+  "en": "barbell wide bench press",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0124",
+  "name": "اسکوات پا باز هالتر",
+  "en": "barbell wide squat",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0123",
+  "name": "کول دست باز هالتر",
+  "en": "barbell wide-grip upright row",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0127",
+  "name": "اسکوات زرچر هالتر",
+  "en": "barbell zercher squat",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0455",
+  "name": "جمع کردن انگشتان هالتر",
+  "en": "finger curls",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0562",
+  "name": "چرخش لندماین هالتر",
+  "en": "landmine 180",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-3237",
+  "name": "نشر جانب لندماین هالتر",
+  "en": "landmine lateral raise",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-3194",
+  "name": "اسکوات فرانکنشتاین هالتر",
+  "en": "frankenstein squat",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0036",
+  "name": "پرس زیرسینه دست باز هالتر",
+  "en": "barbell decline wide-grip press",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0053",
+  "name": "اسکوات پرشی هالتر",
+  "en": "barbell jump squat",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0065",
+  "name": "پرس سینه روی زمین تک‌دست هالتر",
+  "en": "barbell one arm floor press",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0067",
+  "name": "یک‌ضرب تک‌دست هالتر",
+  "en": "barbell one arm snatch",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0071",
+  "name": "درازنشست با پرس هالتر",
+  "en": "barbell press sit-up",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-1256",
+  "name": "پرس زیرسینه دست برعکس هالتر",
+  "en": "barbell reverse grip decline bench press",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0094",
+  "name": "چرخش تنه نشسته هالتر",
+  "en": "barbell seated twist",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0107",
+  "name": "نشر جلو تا بالای سر هالتر",
+  "en": "barbell standing front raise over head",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0112",
+  "name": "چرخش تنه ایستاده هالتر",
+  "en": "barbell standing twist",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0126",
+  "name": "مچ نشسته هالتر",
+  "en": "barbell wrist curl",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0028",
+  "name": "کلین و پرس هالتر",
+  "en": "barbell clean and press",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0648",
+  "name": "پاور کلین هالتر",
+  "en": "power clean",
+  "equipment": "هالتر"
+ },
+ {
+  "id": "gym-0285",
+  "name": "جلو بازو تناوبی دمبل",
+  "en": "dumbbell alternate biceps curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1647",
+  "name": "جلو بازو لاری تناوبی دمبل",
+  "en": "dumbbell alternate preacher curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1648",
+  "name": "جلو بازو چکشی نشسته تناوبی دمبل",
+  "en": "dumbbell alternate seated hammer curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-2137",
+  "name": "پرس آرنولدی دمبل",
+  "en": "dumbbell arnold press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0289",
+  "name": "پرس سینه دمبل",
+  "en": "dumbbell bench press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0291",
+  "name": "اسکوات روی نیمکت دمبل",
+  "en": "dumbbell bench squat",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0293",
+  "name": "زیربغل خم دمبل",
+  "en": "dumbbell bent over row",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0294",
+  "name": "جلو بازو جفت دمبل",
+  "en": "dumbbell biceps curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0295",
+  "name": "کلین دمبل",
+  "en": "dumbbell clean",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0297",
+  "name": "جلو بازو تمرکزی دمبل",
+  "en": "dumbbell concentration curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0298",
+  "name": "جلو بازو چکشی ضربدری دمبل",
+  "en": "dumbbell cross body hammer curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0299",
+  "name": "پرس کوبایی دمبل",
+  "en": "dumbbell cuban press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0300",
+  "name": "ددلیفت دمبل",
+  "en": "dumbbell deadlift",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0301",
+  "name": "پرس زیرسینه دمبل",
+  "en": "dumbbell decline bench press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0302",
+  "name": "قفسه زیرسینه دمبل",
+  "en": "dumbbell decline fly",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0303",
+  "name": "پرس زیرسینه چکشی دمبل",
+  "en": "dumbbell decline hammer press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0306",
+  "name": "پشت بازو خوابیده زیرسینه دمبل",
+  "en": "dumbbell decline triceps extension",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1437",
+  "name": "جمع کردن انگشتان دمبل",
+  "en": "dumbbell finger curls",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0308",
+  "name": "قفسه سینه دمبل",
+  "en": "dumbbell fly",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0310",
+  "name": "نشر جلو دمبل",
+  "en": "dumbbell front raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0311",
+  "name": "نشر جانب شست بالا دمبل",
+  "en": "dumbbell full can lateral raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1760",
+  "name": "اسکوات گابلت دمبل",
+  "en": "dumbbell goblet squat",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0313",
+  "name": "جلو بازو چکشی دمبل",
+  "en": "dumbbell hammer curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-3545",
+  "name": "پرس بالاسینه تناوبی دمبل",
+  "en": "dumbbell incline alternate press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0314",
+  "name": "پرس بالاسینه دمبل",
+  "en": "dumbbell incline bench press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0315",
+  "name": "جلو بازو روی میز شیب‌دار دمبل",
+  "en": "dumbbell incline biceps curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0319",
+  "name": "قفسه بالاسینه دمبل",
+  "en": "dumbbell incline fly",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0320",
+  "name": "جلو بازو چکشی روی میز شیب‌دار دمبل",
+  "en": "dumbbell incline hammer curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0321",
+  "name": "پرس بالاسینه چکشی دمبل",
+  "en": "dumbbell incline hammer press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0322",
+  "name": "جلو بازو دست باز روی میز شیب‌دار دمبل",
+  "en": "dumbbell incline inner biceps curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0323",
+  "name": "نشر جانب تک‌دست روی میز شیب‌دار دمبل",
+  "en": "dumbbell incline one arm lateral raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1281",
+  "name": "پرس بالاسینه تک‌دست دمبل",
+  "en": "dumbbell incline one arm press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0326",
+  "name": "نشر خم روی میز شیب‌دار دمبل",
+  "en": "dumbbell incline rear lateral raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0327",
+  "name": "زیربغل روی میز شیب‌دار دمبل",
+  "en": "dumbbell incline row",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0329",
+  "name": "شراگ روی میز شیب‌دار دمبل",
+  "en": "dumbbell incline shrug",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-3542",
+  "name": "نشر تی روی میز شیب‌دار دمبل",
+  "en": "dumbbell incline t-raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0330",
+  "name": "پشت بازو خوابیده بالاسینه دمبل",
+  "en": "dumbbell incline triceps extension",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-3541",
+  "name": "نشر وای روی میز شیب‌دار دمبل",
+  "en": "dumbbell incline y-raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0333",
+  "name": "پشت بازو کیک‌بک دمبل",
+  "en": "dumbbell kickback",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0334",
+  "name": "نشر جانب دمبل",
+  "en": "dumbbell lateral raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0335",
+  "name": "نشر ترکیبی جانب و جلو دمبل",
+  "en": "dumbbell lateral to front raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0336",
+  "name": "لانج رو به جلو دمبل",
+  "en": "dumbbell lunge",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1658",
+  "name": "لانج و جلو بازو دمبل",
+  "en": "dumbbell lunge with bicep curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0863",
+  "name": "چرخش خارجی شانه خوابیده دمبل",
+  "en": "dumbbell lying external shoulder rotation",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0339",
+  "name": "پشت پا خوابیده دمبل",
+  "en": "dumbbell lying femoral",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0343",
+  "name": "پرس سینه تک‌دست دمبل",
+  "en": "dumbbell lying one arm press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0344",
+  "name": "پشت بازو خوابیده تک‌دست کف پایین دمبل",
+  "en": "dumbbell lying one arm pronated triceps extension",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0347",
+  "name": "چرخش ساعد خوابیده رو به پایین دمبل",
+  "en": "dumbbell lying pronation",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1328",
+  "name": "پارویی پشت شانه خوابیده دمبل",
+  "en": "dumbbell lying rear delt row",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0348",
+  "name": "نشر خم خوابیده دمبل",
+  "en": "dumbbell lying rear lateral raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0349",
+  "name": "چرخش ساعد خوابیده رو به بالا دمبل",
+  "en": "dumbbell lying supination",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0351",
+  "name": "پشت بازو خوابیده دمبل",
+  "en": "dumbbell lying triceps extension",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0352",
+  "name": "پرس سینه چکشی دمبل",
+  "en": "dumbbell neutral grip bench press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1285",
+  "name": "قفسه سینه تک‌دست دمبل",
+  "en": "dumbbell one arm bench fly",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0292",
+  "name": "زیربغل خم تک‌دست دمبل",
+  "en": "dumbbell one arm bent-over row",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1663",
+  "name": "جلو بازو لاری چکشی تک‌دست دمبل",
+  "en": "dumbbell one arm hammer preacher curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0354",
+  "name": "پشت بازو کیک‌بک تک‌دست دمبل",
+  "en": "dumbbell one arm kickback",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0355",
+  "name": "نشر جانب تک‌دست دمبل",
+  "en": "dumbbell one arm lateral raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0356",
+  "name": "نشر جانب تک‌دست تکیه‌دار دمبل",
+  "en": "dumbbell one arm lateral raise with support",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0359",
+  "name": "نشر خم تک‌دست با تکیه‌گاه دمبل",
+  "en": "dumbbell one arm reverse fly (with support)",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0361",
+  "name": "پرس سرشانه تک‌دست دمبل",
+  "en": "dumbbell one arm shoulder press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-3888",
+  "name": "یک‌ضرب تک‌دست دمبل",
+  "en": "dumbbell one arm snatch",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1670",
+  "name": "جلو بازو ایستاده تک‌دست دمبل",
+  "en": "dumbbell one arm standing curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1671",
+  "name": "جلو بازو چکشی ایستاده تک‌دست دمبل",
+  "en": "dumbbell one arm standing hammer curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0363",
+  "name": "کول تک‌دست دمبل",
+  "en": "dumbbell one arm upright row",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0368",
+  "name": "مچ معکوس روی نیمکت دمبل",
+  "en": "dumbbell over bench reverse wrist curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0369",
+  "name": "مچ روی نیمکت دمبل",
+  "en": "dumbbell over bench wrist curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0370",
+  "name": "جلو بازو لاری چکشی دمبل",
+  "en": "dumbbell preacher hammer curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0371",
+  "name": "اسکوات پرشی دمبل",
+  "en": "dumbbell plyo squat",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0372",
+  "name": "جلو بازو لاری دمبل",
+  "en": "dumbbell preacher curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0374",
+  "name": "جلو بازو عنکبوتی دمبل",
+  "en": "dumbbell prone incline curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0375",
+  "name": "پول‌اور دمبل",
+  "en": "dumbbell pullover",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1700",
+  "name": "پوش پرس دمبل",
+  "en": "dumbbell push press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0377",
+  "name": "پارویی پشت شانه خم دمبل",
+  "en": "dumbbell rear delt row",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0379",
+  "name": "نشر خم با تکیهٔ سر دمبل",
+  "en": "dumbbell rear lateral raise (support head)",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0381",
+  "name": "لانج معکوس دمبل",
+  "en": "dumbbell rear lunge",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0382",
+  "name": "جلو بازو دست برعکس دمبل",
+  "en": "dumbbell reverse grip biceps curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1624",
+  "name": "پرس سینه دست برعکس دمبل",
+  "en": "dumbbell reverse bench press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0383",
+  "name": "نشر خم دمبل",
+  "en": "dumbbell reverse fly",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0384",
+  "name": "جلو بازو لاری دست برعکس دمبل",
+  "en": "dumbbell reverse preacher curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1459",
+  "name": "ددلیفت رومانیایی دمبل",
+  "en": "dumbbell romanian deadlift",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0387",
+  "name": "نشر جلو نشسته تناوبی دمبل",
+  "en": "dumbbell seated alternate front raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0388",
+  "name": "پرس سرشانه نشسته تناوبی دمبل",
+  "en": "dumbbell seated alternate press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-2317",
+  "name": "نشر جانب نشسته آرنج خم دمبل",
+  "en": "dumbbell seated bent arm lateral raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1677",
+  "name": "جلو بازو نشسته دمبل",
+  "en": "dumbbell seated bicep curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-3547",
+  "name": "جلو بازو و پرس سرشانه نشسته دمبل",
+  "en": "dumbbell seated biceps curl to shoulder press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1379",
+  "name": "ساق نشسته دمبل",
+  "en": "dumbbell seated calf raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0392",
+  "name": "نشر جلو نشسته دمبل",
+  "en": "dumbbell seated front raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0393",
+  "name": "جلو بازو نشسته دست باز دمبل",
+  "en": "dumbbell seated inner biceps curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0394",
+  "name": "پشت بازو کیک‌بک نشسته دمبل",
+  "en": "dumbbell seated kickback",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0396",
+  "name": "نشر جانب نشسته دمبل",
+  "en": "dumbbell seated lateral raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0398",
+  "name": "پشت بازو کیک‌بک نشسته تک‌دست دمبل",
+  "en": "dumbbell seated one arm kickback",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0400",
+  "name": "ساق نشسته تک‌پا دمبل",
+  "en": "dumbbell seated one leg calf raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0402",
+  "name": "جلو بازو لاری نشسته دمبل",
+  "en": "dumbbell seated preacher curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0405",
+  "name": "پرس سرشانه نشسته دمبل",
+  "en": "dumbbell seated shoulder press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0404",
+  "name": "پرس سرشانه نشسته دست موازی دمبل",
+  "en": "dumbbell seated shoulder press (parallel grip)",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-2188",
+  "name": "پشت بازو بالای سر نشسته دمبل",
+  "en": "dumbbell seated triceps extension",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0406",
+  "name": "شراگ دمبل",
+  "en": "dumbbell shrug",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-3664",
+  "name": "پلانک بغل با فلای معکوس دمبل",
+  "en": "dumbbell side plank with rear fly",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-3548",
+  "name": "راه رفتن با وزنه بالای سر تک‌دست دمبل",
+  "en": "dumbbell single arm overhead carry",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0409",
+  "name": "ساق تک‌پا دمبل",
+  "en": "dumbbell single leg calf raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1757",
+  "name": "ددلیفت تک‌پا دمبل",
+  "en": "dumbbell single leg deadlift",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0410",
+  "name": "اسپلیت اسکوات بلغاری دمبل",
+  "en": "dumbbell single leg split squat",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0411",
+  "name": "اسکوات تک‌پا دمبل",
+  "en": "dumbbell single leg squat",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0413",
+  "name": "اسکوات دمبل",
+  "en": "dumbbell squat",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0414",
+  "name": "پرس سرشانه ایستاده تناوبی دمبل",
+  "en": "dumbbell standing alternate overhead press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0417",
+  "name": "ساق ایستاده دمبل",
+  "en": "dumbbell standing calf raise",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0422",
+  "name": "جلو بازو لاری ایستاده تک‌دست روی میز دمبل",
+  "en": "dumbbell standing one arm curl (over incline bench)",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0423",
+  "name": "پشت بازو بالای سر تک‌دست دمبل",
+  "en": "dumbbell standing one arm extension",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0426",
+  "name": "پرس سرشانه ایستاده دمبل",
+  "en": "dumbbell standing overhead press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0427",
+  "name": "پرس سرشانه ایستاده دست موازی دمبل",
+  "en": "dumbbell standing palms in press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0430",
+  "name": "پشت بازو بالای سر ایستاده دمبل",
+  "en": "dumbbell standing triceps extension",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0431",
+  "name": "استپ‌آپ دمبل",
+  "en": "dumbbell step-up",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0432",
+  "name": "ددلیفت زانو ثابت دمبل",
+  "en": "dumbbell stiff leg deadlift",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0436",
+  "name": "پرس تیت دمبل",
+  "en": "dumbbell tate press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0437",
+  "name": "کول دمبل",
+  "en": "dumbbell upright row",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0864",
+  "name": "چرخش خارجی شانه ایستاده دمبل",
+  "en": "dumbbell upright shoulder external rotation",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-5201",
+  "name": "جلو بازو پیشخدمتی دمبل",
+  "en": "dumbbell waiter biceps curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0439",
+  "name": "جلو بازو زاتمن دمبل",
+  "en": "dumbbell zottman curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-2294",
+  "name": "جلو بازو لاری زاتمن دمبل",
+  "en": "dumbbell zottman preacher curl",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-2133",
+  "name": "راه رفتن کشاورز دمبل",
+  "en": "farmers walk",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-3234",
+  "name": "فلای هایت دمبل",
+  "en": "hyght dumbbell fly",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1274",
+  "name": "شنا با دامنهٔ بیشتر دمبل",
+  "en": "deep push up",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1201",
+  "name": "برپی دمبل",
+  "en": "dumbbell burpee",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1277",
+  "name": "قفسه سینه روی توپ دمبل",
+  "en": "dumbbell fly on exercise ball",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1284",
+  "name": "پول‌اور روی توپ دمبل",
+  "en": "dumbbell lying pullover on exercise ball",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1293",
+  "name": "پرس سینه روی توپ دمبل",
+  "en": "dumbbell press on exercise ball",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-1743",
+  "name": "پرس سینه چرخشی دمبل",
+  "en": "dumbbell twisting bench press",
+  "equipment": "دمبل"
+ },
+ {
+  "id": "gym-0148",
+  "name": "پرس سرشانه تناوبی سیم‌کش",
+  "en": "cable alternate shoulder press",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0151",
+  "name": "پرس سینه خوابیده سیم‌کش",
+  "en": "cable bench press",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-1630",
+  "name": "جلو بازو دست جمع سیم‌کش",
+  "en": "cable close grip curl",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-1631",
+  "name": "جلو بازو تمرکزی سیم‌کش",
+  "en": "cable concentration curl",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0154",
+  "name": "فلای معکوس ضربدری سیم‌کش",
+  "en": "cable cross-over reverse fly",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0868",
+  "name": "جلو بازو ایستاده سیم‌کش",
+  "en": "cable curl",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0157",
+  "name": "ددلیفت سیم‌کش",
+  "en": "cable deadlift",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0158",
+  "name": "قفسه زیرسینه خوابیده سیم‌کش",
+  "en": "cable decline fly",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-1632",
+  "name": "جلو بازو درگ سیم‌کش",
+  "en": "cable drag curl",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0162",
+  "name": "نشر جلو سیم‌کش",
+  "en": "cable front raise",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0165",
+  "name": "جلو بازو چکشی با طناب سیم‌کش",
+  "en": "cable hammer curl (with rope)",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-1722",
+  "name": "پشت بازو بالای سر قرقره بالا سیم‌کش",
+  "en": "cable high pulley overhead tricep extension",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0167",
+  "name": "پارویی زانو‌زده از بالا سیم‌کش",
+  "en": "cable high row (kneeling)",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0168",
+  "name": "نزدیک کردن ران سیم‌کش",
+  "en": "cable hip adduction",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0169",
+  "name": "پرس بالاسینه سیم‌کش",
+  "en": "cable incline bench press",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0171",
+  "name": "قفسه بالاسینه سیم‌کش",
+  "en": "cable incline fly",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0173",
+  "name": "پشت بازو خوابیده روی میز شیب‌دار سیم‌کش",
+  "en": "cable incline triceps extension",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0860",
+  "name": "پشت بازو کیک‌بک سیم‌کش",
+  "en": "cable kickback",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0175",
+  "name": "کرانچ زانو‌زده سیم‌کش",
+  "en": "cable kneeling crunch",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-3697",
+  "name": "پارویی پشت شانه زانو‌زده با طناب سیم‌کش",
+  "en": "cable kneeling rear delt row (with rope) (male)",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0198",
+  "name": "لت از جلو سیم‌کش",
+  "en": "cable pulldown",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0177",
+  "name": "لت با طناب سیم‌کش",
+  "en": "cable lateral pulldown (with rope attachment)",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-2616",
+  "name": "لت دسته مثلثی سیم‌کش",
+  "en": "cable lateral pulldown with v-bar",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0178",
+  "name": "نشر جانب سیم‌کش",
+  "en": "cable lateral raise",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0179",
+  "name": "کراس‌اور از پایین سیم‌کش",
+  "en": "cable low fly",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0180",
+  "name": "قایقی از پایین سیم‌کش",
+  "en": "cable low seated row",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-1634",
+  "name": "جلو بازو خوابیده سیم‌کش",
+  "en": "cable lying bicep curl",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0185",
+  "name": "قفسه سینه خوابیده سیم‌کش",
+  "en": "cable lying fly",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0188",
+  "name": "کراس‌اور میانی سیم‌کش",
+  "en": "cable middle fly",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0189",
+  "name": "زیربغل خم تک‌دست سیم‌کش",
+  "en": "cable one arm bent over row",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0190",
+  "name": "جلو بازو تک‌دست سیم‌کش",
+  "en": "cable one arm curl",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0191",
+  "name": "نشر خم تک‌دست سیم‌کش",
+  "en": "cable one arm lateral bent-over",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0192",
+  "name": "نشر جانب تک‌دست سیم‌کش",
+  "en": "cable one arm lateral raise",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-1633",
+  "name": "جلو بازو لاری تک‌دست سیم‌کش",
+  "en": "cable one arm preacher curl",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-3563",
+  "name": "لت تک‌دست سیم‌کش",
+  "en": "cable one arm pulldown",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0193",
+  "name": "پارویی زانو‌زده تک‌دست از بالا سیم‌کش",
+  "en": "cable one arm straight back high row (kneeling)",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-1723",
+  "name": "پشت بازو تک‌دست از بالا سیم‌کش",
+  "en": "cable one arm tricep pushdown",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-1636",
+  "name": "جلو بازو از بالا سیم‌کش",
+  "en": "cable overhead curl",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0194",
+  "name": "پشت بازو بالای سر با طناب سیم‌کش",
+  "en": "cable overhead triceps extension (rope attachment)",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0195",
+  "name": "جلو بازو لاری سیم‌کش",
+  "en": "cable preacher curl",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0196",
+  "name": "پول‌ترو با طناب سیم‌کش",
+  "en": "cable pull through (with rope)",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0201",
+  "name": "پشت بازو از بالا با میله سیم‌کش",
+  "en": "cable pushdown",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0200",
+  "name": "پشت بازو از بالا با طناب سیم‌کش",
+  "en": "cable pushdown (with rope attachment)",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0203",
+  "name": "پارویی پشت شانه با طناب سیم‌کش",
+  "en": "cable rear delt row (with rope)",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0873",
+  "name": "کرانچ معکوس سیم‌کش",
+  "en": "cable reverse crunch",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0206",
+  "name": "جلو بازو دست برعکس سیم‌کش",
+  "en": "cable reverse curl",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-1413",
+  "name": "جلو بازو تک‌دست دست برعکس سیم‌کش",
+  "en": "cable reverse one arm curl",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0210",
+  "name": "مچ معکوس سیم‌کش",
+  "en": "cable reverse wrist curl",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0207",
+  "name": "پشت بازو از بالا دست برعکس سیم‌کش",
+  "en": "cable reverse-grip pushdown",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-1323",
+  "name": "قایقی با طناب سیم‌کش",
+  "en": "cable rope seated row",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-2144",
+  "name": "پرس سینه نشسته سیم‌کش",
+  "en": "cable seated chest press",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0212",
+  "name": "کرانچ نشسته سیم‌کش",
+  "en": "cable seated crunch",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-1641",
+  "name": "جلو بازو نشسته سیم‌کش",
+  "en": "cable seated curl",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0213",
+  "name": "قایقی از بالا دسته مثلثی سیم‌کش",
+  "en": "cable seated high row (v-bar)",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0214",
+  "name": "قایقی تک‌دست تناوبی سیم‌کش",
+  "en": "cable seated one arm alternate row",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0215",
+  "name": "نشر خم نشسته سیم‌کش",
+  "en": "cable seated rear lateral raise",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0216",
+  "name": "چرخش داخلی شانه نشسته سیم‌کش",
+  "en": "cable seated shoulder internal rotation",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0218",
+  "name": "قایقی دست باز سیم‌کش",
+  "en": "cable seated wide-grip row",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0219",
+  "name": "پرس سرشانه سیم‌کش",
+  "en": "cable shoulder press",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0220",
+  "name": "شراگ سیم‌کش",
+  "en": "cable shrug",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0222",
+  "name": "خم جانبی سیم‌کش",
+  "en": "cable side bend",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0223",
+  "name": "کرانچ پهلو سیم‌کش",
+  "en": "cable side crunch",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-1717",
+  "name": "اسکوات و قایقی با طناب سیم‌کش",
+  "en": "cable squat row (with rope attachment)",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0224",
+  "name": "مچ از پشت ایستاده سیم‌کش",
+  "en": "cable standing back wrist curl",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-1375",
+  "name": "ساق ایستاده سیم‌کش",
+  "en": "cable standing calf raise",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0225",
+  "name": "فلای معکوس ایستاده از بالا سیم‌کش",
+  "en": "cable standing cross-over high reverse fly",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0227",
+  "name": "کراس‌اور ایستاده از بالا سیم‌کش",
+  "en": "cable standing fly",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0228",
+  "name": "کیک‌بک باسن سیم‌کش",
+  "en": "cable standing hip extension",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0230",
+  "name": "چرخش مورب پایین به بالا سیم‌کش",
+  "en": "cable standing lift",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0231",
+  "name": "پشت بازو ایستاده تک‌دست سیم‌کش",
+  "en": "cable standing one arm triceps extension",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0233",
+  "name": "فیس پول ایستاده با طناب سیم‌کش",
+  "en": "cable standing rear delt row (with rope)",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0234",
+  "name": "قایقی ایستاده دسته مثلثی سیم‌کش",
+  "en": "cable standing row (v-bar)",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0235",
+  "name": "چرخش خارجی شانه ایستاده سیم‌کش",
+  "en": "cable standing shoulder external rotation",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0238",
+  "name": "زیربغل دست صاف سیم‌کش",
+  "en": "cable straight arm pulldown",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0237",
+  "name": "زیربغل دست صاف با طناب سیم‌کش",
+  "en": "cable straight arm pulldown (with rope)",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0240",
+  "name": "فلای معکوس خوابیده سیم‌کش",
+  "en": "cable supine reverse fly",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0241",
+  "name": "پشت بازو از بالا دسته مثلثی سیم‌کش",
+  "en": "cable triceps pushdown (v-bar)",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0243",
+  "name": "چرخش تنه سیم‌کش",
+  "en": "cable twist",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0862",
+  "name": "چرخش مورب بالا به پایین سیم‌کش",
+  "en": "cable twist (up-down)",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0245",
+  "name": "لت دست برعکس سیم‌کش",
+  "en": "cable underhand pulldown",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0246",
+  "name": "کول سیم‌کش",
+  "en": "cable upright row",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0247",
+  "name": "مچ سیم‌کش",
+  "en": "cable wrist curl",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0818",
+  "name": "لت دست موازی سیم‌کش",
+  "en": "twin handle parallel grip lat pulldown",
+  "equipment": "سیم‌کش"
+ },
+ {
+  "id": "gym-0009",
+  "name": "دیپ سینه کمکی دستگاه",
+  "en": "assisted chest dip (kneeling)",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0015",
+  "name": "بارفیکس کمکی دست موازی جمع دستگاه",
+  "en": "assisted parallel close grip pull-up",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0017",
+  "name": "بارفیکس کمکی دستگاه",
+  "en": "assisted pull-up",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0019",
+  "name": "دیپ پشت بازو کمکی دستگاه",
+  "en": "assisted triceps dip (kneeling)",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-2287",
+  "name": "پرس پا تناوبی دستگاه",
+  "en": "lever alternate leg press",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0573",
+  "name": "فیله کمر دستگاه",
+  "en": "lever back extension",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-3200",
+  "name": "زیربغل تی‌بار دسته مثلثی دستگاه",
+  "en": "lever bent-over row with v-bar",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0575",
+  "name": "جلو بازو دستگاه",
+  "en": "lever bicep curl",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-2289",
+  "name": "پرس ساق دستگاه",
+  "en": "lever calf press",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0577",
+  "name": "پرس سینه دستگاه",
+  "en": "lever chest press",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-1300",
+  "name": "پرس زیرسینه دستگاه",
+  "en": "lever decline chest press",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-1253",
+  "name": "ساق دانکی دستگاه",
+  "en": "lever donkey calf raise",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0579",
+  "name": "لت از جلو دستگاه",
+  "en": "lever front pulldown",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-1615",
+  "name": "جلو بازو لاری چکشی دستگاه",
+  "en": "lever hammer grip preacher curl",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0581",
+  "name": "قایقی از بالا دستگاه",
+  "en": "lever high row",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-2611",
+  "name": "پرس پا افقی تک‌پا دستگاه",
+  "en": "lever horizontal one leg press",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-1299",
+  "name": "پرس بالاسینه دستگاه",
+  "en": "lever incline chest press",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0582",
+  "name": "پشت پا زانو‌زده دستگاه",
+  "en": "lever kneeling leg curl",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0584",
+  "name": "نشر جانب دستگاه",
+  "en": "lever lateral raise",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0585",
+  "name": "جلو پا دستگاه",
+  "en": "lever leg extension",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0586",
+  "name": "پشت پا خوابیده دستگاه",
+  "en": "lever lying leg curl",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0588",
+  "name": "قایقی دست جمع دستگاه",
+  "en": "lever narrow grip seated row",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0592",
+  "name": "جلو بازو لاری دستگاه",
+  "en": "lever preacher curl",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-2285",
+  "name": "پول‌اور دستگاه",
+  "en": "lever pullover",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-2736",
+  "name": "لت دست برعکس دستگاه",
+  "en": "lever reverse grip lateral pulldown",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0593",
+  "name": "فیله معکوس دستگاه",
+  "en": "lever reverse hyperextension",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0594",
+  "name": "ساق نشسته دستگاه",
+  "en": "lever seated calf raise",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-1452",
+  "name": "کرانچ نشسته دستگاه",
+  "en": "lever seated crunch",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-1451",
+  "name": "دیپ نشسته دستگاه",
+  "en": "lever seated dip",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0596",
+  "name": "قفسه سینه نشسته دستگاه",
+  "en": "lever seated fly",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0597",
+  "name": "خارج ران نشسته دستگاه",
+  "en": "lever seated hip abduction",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0598",
+  "name": "داخل ران نشسته دستگاه",
+  "en": "lever seated hip adduction",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0599",
+  "name": "پشت پا نشسته دستگاه",
+  "en": "lever seated leg curl",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0602",
+  "name": "فلای معکوس نشسته دستگاه",
+  "en": "lever seated reverse fly",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-1350",
+  "name": "قایقی نشسته دستگاه",
+  "en": "lever seated row",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0587",
+  "name": "پرس سرشانه نشسته دستگاه",
+  "en": "lever military press",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0604",
+  "name": "شراگ دستگاه",
+  "en": "lever shrug",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0605",
+  "name": "ساق ایستاده دستگاه",
+  "en": "lever standing calf raise",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0606",
+  "name": "زیربغل تی‌بار دستگاه",
+  "en": "lever t bar row",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0607",
+  "name": "پشت بازو دستگاه",
+  "en": "lever triceps extension",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-1313",
+  "name": "قایقی تک‌دست دستگاه",
+  "en": "lever unilateral row",
+  "equipment": "دستگاه"
+ },
+ {
+  "id": "gym-0798",
+  "name": "دوچرخه ثابت",
+  "en": "stationary bike walk",
+  "equipment": "دستگاه هوازی"
+ },
+ {
+  "id": "gym-3666",
+  "name": "پیاده‌روی شیب‌دار روی تردمیل",
+  "en": "walking on incline treadmill",
+  "equipment": "دستگاه هوازی"
+ },
+ {
+  "id": "gym-0746",
+  "name": "شراگ از پشت اسمیت",
+  "en": "smith back shrug",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-0748",
+  "name": "پرس سینه اسمیت",
+  "en": "smith bench press",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-0749",
+  "name": "گود مورنینگ زانو خم اسمیت",
+  "en": "smith bent knee good morning",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-1359",
+  "name": "زیربغل خم اسمیت",
+  "en": "smith bent over row",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-0751",
+  "name": "پرس سینه دست جمع اسمیت",
+  "en": "smith close-grip bench press",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-0752",
+  "name": "ددلیفت اسمیت",
+  "en": "smith deadlift",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-0753",
+  "name": "پرس زیرسینه اسمیت",
+  "en": "smith decline bench press",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-1433",
+  "name": "اسکوات از جلو اسمیت",
+  "en": "smith front squat (clean grip)",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-0755",
+  "name": "هاک اسکوات اسمیت",
+  "en": "smith hack squat",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-0757",
+  "name": "پرس بالاسینه اسمیت",
+  "en": "smith incline bench press",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-1683",
+  "name": "جلو بازو اسمیت",
+  "en": "smith machine bicep curl",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-0761",
+  "name": "زیربغل خم دست جمع اسمیت",
+  "en": "smith narrow row",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-1360",
+  "name": "زیربغل خم تک‌دست اسمیت",
+  "en": "smith one arm row",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-1361",
+  "name": "زیربغل خم دست برعکس اسمیت",
+  "en": "smith reverse grip bent over row",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-0765",
+  "name": "پرس سرشانه نشسته اسمیت",
+  "en": "smith seated shoulder press",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-0767",
+  "name": "شراگ اسمیت",
+  "en": "smith shrug",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-0768",
+  "name": "اسپلیت اسکوات بلغاری اسمیت",
+  "en": "smith single leg split squat",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-0770",
+  "name": "اسکوات اسمیت",
+  "en": "smith squat",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-0773",
+  "name": "ساق ایستاده اسمیت",
+  "en": "smith standing leg calf raise",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-0774",
+  "name": "پرس نظامی ایستاده اسمیت",
+  "en": "smith standing military press",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-3142",
+  "name": "اسکوات سومو اسمیت",
+  "en": "smith sumo squat",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-0775",
+  "name": "کول اسمیت",
+  "en": "smith upright row",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-1308",
+  "name": "پرس سینه دست باز اسمیت",
+  "en": "smith wide grip bench press",
+  "equipment": "اسمیت"
+ },
+ {
+  "id": "gym-1383",
+  "name": "ساق روی دستگاه هاک دستگاه ریلی",
+  "en": "hack calf raise",
+  "equipment": "دستگاه ریلی"
+ },
+ {
+  "id": "gym-1425",
+  "name": "پرس پا ۴۵ درجه تک‌پا دستگاه ریلی",
+  "en": "sled 45 degrees one leg press",
+  "equipment": "دستگاه ریلی"
+ },
+ {
+  "id": "gym-0738",
+  "name": "پرس ساق ۴۵ درجه دستگاه ریلی",
+  "en": "sled 45° calf press",
+  "equipment": "دستگاه ریلی"
+ },
+ {
+  "id": "gym-0739",
+  "name": "پرس پا ۴۵ درجه دستگاه ریلی",
+  "en": "sled 45° leg press",
+  "equipment": "دستگاه ریلی"
+ },
+ {
+  "id": "gym-0740",
+  "name": "پرس پا ۴۵ درجه پا باز دستگاه ریلی",
+  "en": "sled 45° leg wide press",
+  "equipment": "دستگاه ریلی"
+ },
+ {
+  "id": "gym-0743",
+  "name": "هاک اسکوات دستگاه ریلی",
+  "en": "sled hack squat",
+  "equipment": "دستگاه ریلی"
+ },
+ {
+  "id": "gym-1392",
+  "name": "پرس ساق تک‌پا دستگاه ریلی",
+  "en": "sled one leg calf press on leg press",
+  "equipment": "دستگاه ریلی"
+ },
+ {
+  "id": "gym-1748",
+  "name": "پشت بازو خوابیده دست جمع پشت سر هالتر EZ",
+  "en": "ez bar lying close grip triceps extension behind head",
+  "equipment": "هالتر EZ"
+ },
+ {
+  "id": "gym-1749",
+  "name": "پشت بازو فرانسوی ایستاده هالتر EZ",
+  "en": "ez bar standing french press",
+  "equipment": "هالتر EZ"
+ },
+ {
+  "id": "gym-1627",
+  "name": "جلو بازو لاری دست جمع هالتر EZ",
+  "en": "ez barbell close grip preacher curl",
+  "equipment": "هالتر EZ"
+ },
+ {
+  "id": "gym-0446",
+  "name": "جلو بازو دست جمع هالتر EZ",
+  "en": "ez barbell close-grip curl",
+  "equipment": "هالتر EZ"
+ },
+ {
+  "id": "gym-0447",
+  "name": "جلو بازو هالتر EZ",
+  "en": "ez barbell curl",
+  "equipment": "هالتر EZ"
+ },
+ {
+  "id": "gym-2186",
+  "name": "پشت بازو خوابیده زیرسینه هالتر EZ",
+  "en": "ez barbell decline triceps extension",
+  "equipment": "هالتر EZ"
+ },
+ {
+  "id": "gym-0449",
+  "name": "پشت بازو خوابیده بالاسینه هالتر EZ",
+  "en": "ez barbell incline triceps extension",
+  "equipment": "هالتر EZ"
+ },
+ {
+  "id": "gym-0451",
+  "name": "جلو بازو دست برعکس هالتر EZ",
+  "en": "ez barbell reverse grip curl",
+  "equipment": "هالتر EZ"
+ },
+ {
+  "id": "gym-0452",
+  "name": "جلو بازو لاری دست برعکس هالتر EZ",
+  "en": "ez barbell reverse grip preacher curl",
+  "equipment": "هالتر EZ"
+ },
+ {
+  "id": "gym-1458",
+  "name": "جلو بازو نشسته هالتر EZ",
+  "en": "ez barbell seated curls",
+  "equipment": "هالتر EZ"
+ },
+ {
+  "id": "gym-0453",
+  "name": "پشت بازو نشسته بالای سر هالتر EZ",
+  "en": "ez barbell seated triceps extension",
+  "equipment": "هالتر EZ"
+ },
+ {
+  "id": "gym-0454",
+  "name": "جلو بازو عنکبوتی هالتر EZ",
+  "en": "ez barbell spider curl",
+  "equipment": "هالتر EZ"
+ },
+ {
+  "id": "gym-2432",
+  "name": "پرس سینه دست جمع هالتر EZ",
+  "en": "ez-bar close-grip bench press",
+  "equipment": "هالتر EZ"
+ },
+ {
+  "id": "gym-2741",
+  "name": "جلو بازو دست باز هالتر EZ",
+  "en": "ez-barbell standing wide grip biceps curl",
+  "equipment": "هالتر EZ"
+ },
+ {
+  "id": "gym-0520",
+  "name": "پرس سرشانه تناوبی کتل‌بل",
+  "en": "kettlebell alternating press",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0519",
+  "name": "پرس سینه روی زمین تناوبی کتل‌بل",
+  "en": "kettlebell alternating press on floor",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0521",
+  "name": "پارویی پلانک تناوبی کتل‌بل",
+  "en": "kettlebell alternating renegade row",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0522",
+  "name": "زیربغل خم تناوبی کتل‌بل",
+  "en": "kettlebell alternating row",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0523",
+  "name": "پرس آرنولدی کتل‌بل",
+  "en": "kettlebell arnold press",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0528",
+  "name": "پوش پرس جفت کتل‌بل",
+  "en": "kettlebell double push press",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0532",
+  "name": "حرکت عدد هشت کتل‌بل",
+  "en": "kettlebell figure 8",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0533",
+  "name": "اسکوات از جلو کتل‌بل",
+  "en": "kettlebell front squat",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0534",
+  "name": "اسکوات گابلت کتل‌بل",
+  "en": "kettlebell goblet squat",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0535",
+  "name": "هنگ کلین کتل‌بل",
+  "en": "kettlebell hang clean",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0536",
+  "name": "لانج با عبور وزنه کتل‌بل",
+  "en": "kettlebell lunge pass through",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-1298",
+  "name": "پرس سینه روی زمین تک‌دست کتل‌بل",
+  "en": "kettlebell one arm floor press",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0540",
+  "name": "پوش پرس تک‌دست کتل‌بل",
+  "en": "kettlebell one arm push press",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0541",
+  "name": "زیربغل خم تک‌دست کتل‌بل",
+  "en": "kettlebell one arm row",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0542",
+  "name": "یک‌ضرب تک‌دست کتل‌بل",
+  "en": "kettlebell one arm snatch",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0544",
+  "name": "اسکوات پیستول کتل‌بل",
+  "en": "kettlebell pistol squat",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0546",
+  "name": "پرس سرشانه نشسته کتل‌بل",
+  "en": "kettlebell seated press",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0548",
+  "name": "سومو های‌پول کتل‌بل",
+  "en": "kettlebell sumo high pull",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0549",
+  "name": "سوئینگ کتل‌بل",
+  "en": "kettlebell swing",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0550",
+  "name": "تراستر کتل‌بل",
+  "en": "kettlebell thruster",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0551",
+  "name": "برخاستن ترکی با اسکوات کتل‌بل",
+  "en": "kettlebell turkish get up (squat style)",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0552",
+  "name": "کلین جفت‌دست کتل‌بل",
+  "en": "kettlebell two arm clean",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0553",
+  "name": "پرس سرشانه جفت‌دست کتل‌بل",
+  "en": "kettlebell two arm military press",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-1345",
+  "name": "زیربغل خم جفت‌دست کتل‌بل",
+  "en": "kettlebell two arm row",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0554",
+  "name": "آسیاب بادی کتل‌بل",
+  "en": "kettlebell windmill",
+  "equipment": "کتل‌بل"
+ },
+ {
+  "id": "gym-0830",
+  "name": "دیپ نیمکت با وزنه",
+  "en": "weighted bench dip",
+  "equipment": "وزنه آزاد"
+ },
+ {
+  "id": "gym-0832",
+  "name": "کرانچ با وزنه",
+  "en": "weighted crunch",
+  "equipment": "وزنه آزاد"
+ },
+ {
+  "id": "gym-3670",
+  "name": "درازنشست شیب منفی با وزنه",
+  "en": "weighted decline sit-up",
+  "equipment": "وزنه آزاد"
+ },
+ {
+  "id": "gym-0834",
+  "name": "نشر جلو با صفحه",
+  "en": "weighted front raise",
+  "equipment": "وزنه آزاد"
+ },
+ {
+  "id": "gym-0841",
+  "name": "بارفیکس با وزنه",
+  "en": "weighted pull-up",
+  "equipment": "وزنه آزاد"
+ },
+ {
+  "id": "gym-0856",
+  "name": "پرس اسوند",
+  "en": "weighted svend press",
+  "equipment": "وزنه آزاد"
+ },
+ {
+  "id": "gym-1767",
+  "name": "دیپ پارالل با وزنه",
+  "en": "weighted triceps dip on high parallel bars",
+  "equipment": "وزنه آزاد"
+ },
+ {
+  "id": "gym-0859",
+  "name": "غلتک مچ",
+  "en": "wrist roller",
+  "equipment": "وزنه آزاد"
+ },
+ {
+  "id": "gym-0811",
+  "name": "ددلیفت ترپ‌بار ترپ‌بار",
+  "en": "trap bar deadlift",
+  "equipment": "ترپ‌بار"
+ },
+ {
+  "id": "gym-0857",
+  "name": "رول‌اوت شکم چرخ شکم",
+  "en": "wheel rollout",
+  "equipment": "چرخ شکم"
+ },
+ {
+  "id": "gym-0968",
+  "name": "جلو بازو تناوبی کش",
+  "en": "band alternating biceps curl",
+  "equipment": "کش"
+ },
+ {
+  "id": "gym-0970",
+  "name": "بارفیکس کمکی کش",
+  "en": "band assisted pull-up",
+  "equipment": "کش"
+ },
+ {
+  "id": "gym-0978",
+  "name": "نشر جلو کش",
+  "en": "band front raise",
+  "equipment": "کش"
+ },
+ {
+  "id": "gym-0979",
+  "name": "پرس پالوف افقی کش",
+  "en": "band horizontal pallof press",
+  "equipment": "کش"
+ },
+ {
+  "id": "gym-0991",
+  "name": "پول‌ترو کش",
+  "en": "band pull through",
+  "equipment": "کش"
+ },
+ {
+  "id": "gym-0993",
+  "name": "فلای معکوس کش",
+  "en": "band reverse fly",
+  "equipment": "کش"
+ },
+ {
+  "id": "gym-0997",
+  "name": "پرس سرشانه کش",
+  "en": "band shoulder press",
+  "equipment": "کش"
+ },
+ {
+  "id": "gym-1018",
+  "name": "شراگ کش",
+  "en": "band shrug",
+  "equipment": "کش"
+ },
+ {
+  "id": "gym-1001",
+  "name": "اسپلیت اسکوات بلغاری کش",
+  "en": "band single leg split squat",
+  "equipment": "کش"
+ },
+ {
+  "id": "gym-1004",
+  "name": "اسکوات کش",
+  "en": "band squat",
+  "equipment": "کش"
+ },
+ {
+  "id": "gym-1005",
+  "name": "کرانچ ایستاده کش",
+  "en": "band standing crunch",
+  "equipment": "کش"
+ },
+ {
+  "id": "gym-1008",
+  "name": "استپ‌آپ کش",
+  "en": "band step-up",
+  "equipment": "کش"
+ },
+ {
+  "id": "gym-1009",
+  "name": "ددلیفت زانو ثابت کش",
+  "en": "band stiff leg deadlift",
+  "equipment": "کش"
+ },
+ {
+  "id": "gym-1013",
+  "name": "لت دست برعکس کش",
+  "en": "band underhand pulldown",
+  "equipment": "کش"
+ },
+ {
+  "id": "gym-1017",
+  "name": "نشر وای کش",
+  "en": "band y-raise",
+  "equipment": "کش"
+ },
+ {
+  "id": "move-1167",
+  "name": "باز و بسته کردن دست‌ها",
+  "en": "Dynamic Chest Stretch",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-1346",
+  "name": "کشش زیربغل روی زانو",
+  "en": "Kneeling Lat Stretch",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-1576",
+  "name": "کشش پشت ران خوابیده",
+  "en": "Leg Up Hamstring Stretch",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-0613",
+  "name": "کشش جلوی ران به پهلو",
+  "en": "Lying (Side) Quads Stretch",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-0643",
+  "name": "کشش پشت بازو بالای سر",
+  "en": "Overhead Triceps Stretch",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-0669",
+  "name": "کشش پشت شانه",
+  "en": "Rear Deltoid Stretch",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-2571",
+  "name": "کشش پویای قورباغه",
+  "en": "Rocking Frog Stretch",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-1424",
+  "name": "کشش باسن نشسته روی زمین",
+  "en": "Seated Glute Stretch",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-2567",
+  "name": "کشش پیریفورمیس روی صندلی",
+  "en": "Seated Piriformis Stretch",
+  "equipment": "صندلی"
+ },
+ {
+  "id": "move-0794",
+  "name": "کشش پهلو ایستاده",
+  "en": "Standing Lateral Stretch",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-1365",
+  "name": "کشش بالای پشت",
+  "en": "Upper Back Stretch",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-1604",
+  "name": "لانج با کشش و چرخش تنه",
+  "en": "World Greatest Stretch",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-3672",
+  "name": "گام رفت و برگشت",
+  "en": "Back And Forth Step",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-3636",
+  "name": "زانو بلند تکیه به دیوار",
+  "en": "High Knee Against Wall",
+  "equipment": "دیوار"
+ },
+ {
+  "id": "move-0501",
+  "name": "برپی جک",
+  "en": "Jack Burpee",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-0685",
+  "name": "دویدن",
+  "en": "Run",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-0684",
+  "name": "دویدن روی تردمیل",
+  "en": "Run (Equipment)",
+  "equipment": "تردمیل"
+ },
+ {
+  "id": "move-3219",
+  "name": "پرش قیچی",
+  "en": "Scissor Jumps",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-3361",
+  "name": "پرش جانبی اسکیت‌باز",
+  "en": "Skater Hops",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-3223",
+  "name": "پرش ستاره‌ای",
+  "en": "Star Jump",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-2141",
+  "name": "الپتیکال",
+  "en": "Walk Elliptical Cross Trainer",
+  "equipment": "الپتیکال"
+ },
+ {
+  "id": "move-2311",
+  "name": "پله‌نورد دستگاه",
+  "en": "Walking On Stepmill",
+  "equipment": "پله‌نورد"
+ },
+ {
+  "id": "move-1368",
+  "name": "چرخش مچ پا",
+  "en": "Ankle Circles",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-3639",
+  "name": "چرخش زانوهای خم خوابیده",
+  "en": "Bent Knee Lying Twist",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-1494",
+  "name": "کشش پروانه نشسته",
+  "en": "Butterfly Yoga Pose",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-3561",
+  "name": "پل باسن با گام متناوب",
+  "en": "Glute Bridge March",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-1471",
+  "name": "راه رفتن با دست تا پلانک",
+  "en": "Inchworm",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-1688",
+  "name": "لانج با چرخش بالاتنه",
+  "en": "Lunge With Twist",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-2329",
+  "name": "چرخش نشسته ستون سینه‌ای",
+  "en": "Spine Twist",
+  "equipment": "بدون وسیله"
+ },
+ {
+  "id": "move-1686",
+  "name": "اسکوات با چرخش و دست بالا",
+  "en": "Squat To Overhead Reach With Twist",
+  "equipment": "بدون وسیله"
+ }
+]
